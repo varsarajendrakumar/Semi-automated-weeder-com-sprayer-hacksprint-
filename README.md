@@ -71,4 +71,6 @@ The setup instructions, hardware connections, software installation steps, and o
 
 project report
 https://drive.google.com/file/d/1Nw7ufuL7b7yqb4bxE2Wq08Xq36YSY1Iy/view?usp=drivesdk
+bom
+https://docs.google.com/spreadsheets/d/1sT9Xpn-eBtZfaiTi_NhdxMLgvo2tXmM_/edit?usp=drivesdk&ouid=101667753440881946140&rtpof=true&sd=true
 
