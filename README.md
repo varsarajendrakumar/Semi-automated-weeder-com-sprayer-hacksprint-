@@ -69,3 +69,6 @@ To be added.
 
 The setup instructions, hardware connections, software installation steps, and operating procedure will be updated after the initial prototype and software development are completed.
 
+project report
+https://drive.google.com/file/d/1Nw7ufuL7b7yqb4bxE2Wq08Xq36YSY1Iy/view?usp=drivesdk
+
